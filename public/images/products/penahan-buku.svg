@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#EFECE6"/>
+  <rect x="32" y="32" width="576" height="416" stroke="#D8D2C7" stroke-width="1"/>
+  <!-- Left steel bookend -->
+  <path d="M145 344 L210 344 L210 156 L192 156 L192 326 L145 326 Z" fill="#262626" stroke="#1C1917" stroke-width="2"/>
+  <!-- Books between -->
+  <rect x="212" y="136" width="44" height="208" fill="#B84A27" stroke="#1C1917" stroke-width="2"/>
+  <rect x="256" y="152" width="38" height="192" fill="#E7E2D8" stroke="#1C1917" stroke-width="2"/>
+  <rect x="294" y="126" width="52" height="218" fill="#3B4D3E" stroke="#1C1917" stroke-width="2"/>
+  <rect x="346" y="164" width="36" height="180" fill="#D4C7B0" stroke="#1C1917" stroke-width="2"/>
+  <!-- Right steel bookend -->
+  <path d="M447 344 L382 344 L382 156 L400 156 L400 326 L447 326 Z" fill="#262626" stroke="#1C1917" stroke-width="2"/>
+  <text x="52" y="424" font-family="monospace" font-size="12" fill="#78716C">FIG 05 / BENT CARBON STEEL 3MM · CORK BASE</text>
+</svg>

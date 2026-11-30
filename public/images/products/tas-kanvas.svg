@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#EFECE6"/>
+  <rect x="32" y="32" width="576" height="416" stroke="#D8D2C7" stroke-width="1"/>
+  <!-- Handles -->
+  <path d="M245 162 C245 96 395 96 395 162" stroke="#3B352E" stroke-width="12" stroke-linecap="round"/>
+  <!-- Tote body -->
+  <path d="M180 162 L460 162 L442 356 L198 356 Z" fill="#4B5340" stroke="#1C1917" stroke-width="2"/>
+  <!-- Reinforced base -->
+  <path d="M192 298 L448 298 L442 356 L198 356 Z" fill="#353B2D" stroke="#1C1917" stroke-width="2"/>
+  <!-- Front pocket -->
+  <rect x="255" y="196" width="130" height="86" fill="#58614B" stroke="#1C1917" stroke-width="1.5"/>
+  <!-- Copper rivets -->
+  <circle cx="245" cy="172" r="4" fill="#C87D55" stroke="#1C1917" stroke-width="1.5"/>
+  <circle cx="395" cy="172" r="4" fill="#C87D55" stroke="#1C1917" stroke-width="1.5"/>
+  <circle cx="261" cy="202" r="3" fill="#C87D55" stroke="#1C1917" stroke-width="1"/>
+  <circle cx="379" cy="202" r="3" fill="#C87D55" stroke="#1C1917" stroke-width="1"/>
+  <text x="52" y="424" font-family="monospace" font-size="12" fill="#78716C">FIG 03 / WAXED CANVAS 16OZ · COPPER RIVETS</text>
+</svg>

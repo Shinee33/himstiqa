@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#EFECE6"/>
+  <rect x="32" y="32" width="576" height="416" stroke="#D8D2C7" stroke-width="1"/>
+  <!-- Stoneware Coffee Server -->
+  <ellipse cx="310" cy="340" rx="108" ry="22" fill="#D5CFC4" stroke="#1C1917" stroke-width="2"/>
+  <path d="M202 340 L226 196 C228 184 238 175 245 170 L240 142 L380 142 L375 170 C382 175 392 184 394 196 L418 340 Z" fill="#DDD7CC" stroke="#1C1917" stroke-width="2"/>
+  <!-- Spout -->
+  <path d="M240 142 L212 132 L236 168" fill="#DDD7CC" stroke="#1C1917" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Handle -->
+  <path d="M388 185 C445 185 452 290 406 296" stroke="#1C1917" stroke-width="14" stroke-linecap="round"/>
+  <path d="M388 185 C445 185 452 290 406 296" stroke="#DDD7CC" stroke-width="10" stroke-linecap="round"/>
+  <!-- Rim -->
+  <ellipse cx="310" cy="142" rx="70" ry="12" fill="#C4BDB0" stroke="#1C1917" stroke-width="2"/>
+  <!-- Glaze band -->
+  <path d="M214 270 Q310 286 406 270" stroke="#7A6F62" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="52" y="424" font-family="monospace" font-size="12" fill="#78716C">FIG 02 / STONEWARE 1240°C · 400ML</text>
+</svg>

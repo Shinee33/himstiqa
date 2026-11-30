@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#EFECE6"/>
+  <rect x="32" y="32" width="576" height="416" stroke="#D8D2C7" stroke-width="1"/>
+  <!-- Open Smyth-sewn notebook -->
+  <rect x="128" y="138" width="384" height="226" rx="2" fill="#292524" stroke="#1C1917" stroke-width="2"/>
+  <!-- Left page -->
+  <path d="M138 144 L318 148 L318 356 L138 354 Z" fill="#FAF8F4" stroke="#1C1917" stroke-width="1.5"/>
+  <!-- Right page -->
+  <path d="M322 148 L502 144 L502 354 L322 356 Z" fill="#F4F1EA" stroke="#1C1917" stroke-width="1.5"/>
+  <!-- Spine stitching -->
+  <line x1="320" y1="148" x2="320" y2="356" stroke="#B84A27" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Dot grid hint -->
+  <g fill="#C6BFB2">
+    <circle cx="170" cy="180" r="1.5"/><circle cx="195" cy="180" r="1.5"/><circle cx="220" cy="180" r="1.5"/><circle cx="245" cy="180" r="1.5"/>
+    <circle cx="170" cy="205" r="1.5"/><circle cx="195" cy="205" r="1.5"/><circle cx="220" cy="205" r="1.5"/><circle cx="245" cy="205" r="1.5"/>
+    <circle cx="170" cy="230" r="1.5"/><circle cx="195" cy="230" r="1.5"/><circle cx="220" cy="230" r="1.5"/><circle cx="245" cy="230" r="1.5"/>
+  </g>
+  <!-- Bookmark ribbon -->
+  <path d="M388 355 L388 394 L398 384 L408 394 L408 355 Z" fill="#B84A27" stroke="#1C1917" stroke-width="1.5"/>
+  <text x="52" y="424" font-family="monospace" font-size="12" fill="#78716C">FIG 04 / A5 SMYTH-SEWN · 100GSM MUNKEN</text>
+</svg>

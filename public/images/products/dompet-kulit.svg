@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#EFECE6"/>
+  <rect x="32" y="32" width="576" height="416" stroke="#D8D2C7" stroke-width="1"/>
+  <!-- Veg-tan leather bifold wallet -->
+  <rect x="170" y="148" width="300" height="196" rx="8" fill="#8C532B" stroke="#1C1917" stroke-width="2"/>
+  <line x1="320" y1="148" x2="320" y2="344" stroke="#5A3318" stroke-width="2"/>
+  <!-- Card slots -->
+  <path d="M188 188 L302 188 L302 326 L188 326 Z" fill="#9D6137" stroke="#1C1917" stroke-width="1.5"/>
+  <path d="M188 228 L302 228" stroke="#1C1917" stroke-width="1.5"/>
+  <path d="M188 268 L302 268" stroke="#1C1917" stroke-width="1.5"/>
+  <path d="M338 188 L452 188 L452 326 L338 326 Z" fill="#9D6137" stroke="#1C1917" stroke-width="1.5"/>
+  <path d="M338 228 L452 228" stroke="#1C1917" stroke-width="1.5"/>
+  <path d="M338 268 L452 268" stroke="#1C1917" stroke-width="1.5"/>
+  <!-- Saddle stitch border -->
+  <rect x="178" y="156" width="284" height="180" rx="4" stroke="#E8D8C3" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="52" y="424" font-family="monospace" font-size="12" fill="#78716C">FIG 06 / FULL-GRAIN VEG-TAN · SADDLE STITCH</text>
+</svg>

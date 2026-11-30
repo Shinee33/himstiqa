@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'DM Serif Display', Georgia, serif;
+    --font-serif: 'DM Serif Display', Georgia, serif;
+    --font-mono: 'DM Mono', ui-monospace, monospace;
+
+    /* Storefront (Warm Artisan) */
+    --color-cream: #FDFAF4;
+    --color-warm: #F5EFE0;
+    --color-parch: #E8DEC8;
+    --color-ink: #1A1714;
+    --color-muted: #7A7066;
+    --color-line: #D6CCBA;
+    --color-terracotta: #C4522A;
+    --color-olive: #4A5240;
+    --color-gold: #B8993A;
+
+    /* Admin Workbench tokens */
+    --color-paper: #F4F3EF;
+    --color-surface: #FFFFFF;
+    --color-accent: #C4522A;
+    --color-forest: #1C5D3B;
+}
+
+@layer base {
+    html { scroll-behavior: smooth; }
+
+    body {
+        background-color: var(--color-cream);
+        color: var(--color-ink);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-terracotta text-cream px-7 py-3.5 font-mono text-xs uppercase tracking-widest hover:bg-ink transition-colors duration-200;
+    }
+    .btn-ghost {
+        @apply border border-current px-7 py-3.5 font-mono text-xs uppercase tracking-widest hover:bg-ink hover:text-cream hover:border-ink transition-colors duration-200;
+    }
+}
